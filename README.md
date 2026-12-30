@@ -16,7 +16,7 @@
 ## 注意事项
 
 - GitHub 首页默认只显示 `main` 分支，要看其他工具的源码需切换到对应分支
-- 只克隆某个工具：`git clone -b <分支名> https://github.com/zack2323-c/My-AI-Tools.git`
+- 只克隆某个工具：`git clone -b <分支名> https://github.com/xlc-z/My-AI-Tools.git`
 - Issues、Releases、代码搜索默认以 `main` 为准，不区分分支
 - 各分支共享同一个对象库，仓库体积是所有分支累计的
 - 删除分支后 GitHub 不会立刻物理删除其中的 commit 对象（短期内仍可用原 SHA 访问），含敏感内容的提交不能只靠删分支来补救
@@ -35,4 +35,4 @@ git checkout main
 
 ## 分支列表
 
-https://github.com/zack2323-c/My-AI-Tools/branches
+https://github.com/xlc-z/My-AI-Tools/branches
