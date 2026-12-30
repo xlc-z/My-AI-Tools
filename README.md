@@ -1,6 +1,6 @@
 # My-AI-Tools
 
-个人自写的 AI 工具合集。`main` 分支只放本说明，工具源码放在各自的**孤儿分支**（orphan branch）中，与 `main` 没有共同历史。
+个人自写的 AI 工具合集。`main` 分支只放本说明，工具源码放在各自的**孤儿分支**（orphan branch）中。
 
 ***
 
